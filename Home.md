@@ -69,7 +69,6 @@ https://docs.docker.com/config/daemon/ipv6/#use-ipv6-for-the-default-bridge-netw
   "fixed-cidr-v6": "fd00::/80",
   "experimental": true,
   "ip6tables": true,
-  "userns-remap": "ubuntu",
   "default-address-pools": [
     { "base": "172.17.0.0/16", "size": 16 },
     { "base": "172.18.0.0/16", "size": 16 },
